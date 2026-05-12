@@ -7,10 +7,24 @@
     "dev": "nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
+    "postinstall": "nuxt prepare",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "test:watch": "vitest --watch",
+    "test:run": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "typecheck": "nuxi typecheck",
+    "prepare": "husky"
   },
   "dependencies": {
+    "@nuxt/fonts": "^0.14.0",
+    "@nuxt/image": "^2.0.0",
+    "@nuxt/test-utils": "^4.0.3",
+    "@nuxtjs/color-mode": "^4.0.0",
     "@tailwindcss/vite": "^4.3.0",
+    "@vueuse/nuxt": "^14.3.0",
     "nuxt": "^4.4.5",
     "prettier": "^3.8.3",
     "tailwindcss": "^4.3.0",
@@ -18,8 +32,24 @@
     "vue-router": "^5.0.6"
   },
   "devDependencies": {
+    "@antfu/eslint-config": "^9.0.0",
     "@nuxt/eslint": "^1.15.2",
+    "@testing-library/vue": "^8.1.0",
+    "@vitest/coverage-v8": "4.1.6",
+    "@vitest/ui": "4.1.6",
     "eslint": "^10.3.0",
-    "typescript": "^6.0.3"
+    "eslint-plugin-format": "^2.0.1",
+    "eslint-plugin-vuejs-accessibility": "^2.5.0",
+    "happy-dom": "^20.9.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.0.4",
+    "tailwind-merge": "^3.6.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.6"
+  },
+  "lint-staged": {
+    "*.{js,ts,mjs,vue}": "eslint --fix",
+    "*.{json,yaml,yml,md,css}": "prettier --write"
   }
 }

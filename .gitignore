@@ -13,11 +13,15 @@ node_modules
 logs
 *.log
 
+# Test coverage
+coverage
+
 # Misc
 .DS_Store
 .fleet
 .idea
 .vscode
+docs
 
 # Local env files
 .env
