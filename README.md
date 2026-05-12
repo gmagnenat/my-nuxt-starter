@@ -1,75 +1,60 @@
-# Nuxt Minimal Starter
+# Nuxt Starter
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+A minimal, opinionated Nuxt 4 starter with batteries-included tooling.
 
-## Setup
+## What's Included
 
-Make sure to install dependencies:
+- **Nuxt 4** with Vue 3 and TypeScript
+- **Tailwind CSS 4** (Vite plugin) with dark mode support
+- **ESLint** — [antfu config](https://github.com/antfu/eslint-config) with Prettier formatting, a11y checks
+- **Husky + lint-staged** — pre-commit hooks run ESLint and Prettier on staged files
+- **Vitest** — configured with `@nuxt/test-utils` and happy-dom
+- **Nuxt Modules** — color-mode, fonts, image, vueuse
+
+## Getting Started
 
 ```bash
-# npm
-npm install
-
-# pnpm
 pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
-npm run dev
-
-# pnpm
+cp .env.example .env
 pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
+## Scripts
 
-Build the application for production:
+| Command              | Description              |
+| -------------------- | ------------------------ |
+| `pnpm dev`           | Start dev server         |
+| `pnpm build`         | Production build         |
+| `pnpm preview`       | Preview production build |
+| `pnpm lint`          | Lint all files           |
+| `pnpm lint:fix`      | Lint and auto-fix        |
+| `pnpm typecheck`     | Run type checking        |
+| `pnpm test`          | Run tests (watch mode)   |
+| `pnpm test:run`      | Run tests once           |
+| `pnpm test:coverage` | Run tests with coverage  |
 
-```bash
-# npm
-npm run build
+## Project Structure
 
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
+```
+app/
+  components/    # Auto-imported (PascalCase: AppHeader.vue)
+  composables/   # Auto-imported (camelCase: useFoo.ts)
+  layouts/       # Layout components
+  pages/         # File-based routing
+  utils/         # Auto-imported utilities
+  error.vue      # Error page
+  app.vue        # Root component
+server/
+  api/           # API routes → /api/*
+  utils/         # Server-only utilities
+tests/           # Vitest test files
 ```
 
-Locally preview production build:
+## Environment Variables
 
-```bash
-# npm
-npm run preview
+Copy `.env.example` to `.env` and fill in the values.
 
-# pnpm
-pnpm preview
+- `NUXT_*` — server-only, accessed via `useRuntimeConfig()`
+- `NUXT_PUBLIC_*` — exposed to client, accessed via `useRuntimeConfig().public`
 
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+See the [Nuxt runtime config docs](https://nuxt.com/docs/guide/going-further/runtime-config) for details.
