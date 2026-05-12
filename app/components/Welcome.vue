@@ -1,16 +1,13 @@
-<template>
-    <div>
-<h1 class="text-3xl font-bold">Hello Title</h1>
-       <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Itaque eum eligendi libero sint animi? Officiis sed mollitia nam. Officia, eveniet!</p>
-    </div>
-</template>
-
 <script>
 export default {
-    setup () {
-        
-
-        return {}
-    }
-}
+  setup() {
+    return {};
+  },
+};
 </script>
+
+<template>
+  <p>
+    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Mollitia nisi, exercitationem quibusdam voluptate adipisci impedit excepturi perferendis distinctio quae earum debitis deleniti expedita pariatur ullam praesentium provident voluptatum quis ea saepe, quisquam consectetur molestias officiis. Distinctio et corporis quam deleniti in! Fuga nobis beatae totam dolore aspernatur quo laborum voluptates.
+  </p>
+</template>
