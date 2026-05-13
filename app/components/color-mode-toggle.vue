@@ -1,4 +1,5 @@
 <script setup lang="ts">
+const { t } = useI18n();
 const colorMode = useColorMode();
 
 function toggle() {
@@ -9,7 +10,7 @@ function toggle() {
 <template>
   <button
     type="button"
-    aria-label="Toggle dark mode"
+    :aria-label="t('common.toggleDarkMode')"
     class="rounded-md p-2 hover:bg-gray-100 dark:hover:bg-gray-800"
     @click="toggle"
   >
