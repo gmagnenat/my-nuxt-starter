@@ -9,7 +9,11 @@ A minimal, opinionated Nuxt 4 starter with batteries-included tooling.
 - **ESLint** — [antfu config](https://github.com/antfu/eslint-config) with Prettier formatting, a11y checks
 - **Husky + lint-staged** — pre-commit hooks run ESLint and Prettier on staged files
 - **Vitest** — configured with `@nuxt/test-utils` and happy-dom
-- **Nuxt Modules** — color-mode, fonts, image, vueuse
+- **Nuxt Modules** — color-mode, fonts, image, icon, vueuse, seo, i18n
+- **i18n** — Swiss locales (de, fr, it, en) with `@nuxtjs/i18n`, prefix routing, locale switcher
+- **SEO** — `@nuxtjs/seo` with site metadata, OG image (satori), robots.txt
+- **Icons** — `@nuxt/icon` with Lucide icon set (CSS mode)
+- **CI** — GitHub Actions workflow (lint, typecheck, test)
 
 ## Getting Started
 
@@ -41,9 +45,11 @@ app/
   composables/   # Auto-imported (camelCase: useFoo.ts)
   layouts/       # Layout components
   pages/         # File-based routing
-  utils/         # Auto-imported utilities
+  utils/         # Auto-imported utilities (cn.ts, etc.)
   error.vue      # Error page
   app.vue        # Root component
+i18n/
+  locales/       # Translation JSON files (de, fr, it, en)
 server/
   api/           # API routes → /api/*
   utils/         # Server-only utilities
