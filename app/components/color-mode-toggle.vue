@@ -13,7 +13,15 @@ function toggle() {
     class="rounded-md p-2 hover:bg-gray-100 dark:hover:bg-gray-800"
     @click="toggle"
   >
-    <span v-if="colorMode.value === 'dark'">☀️</span>
-    <span v-else>🌙</span>
+    <Icon
+      v-if="colorMode.value === 'dark'"
+      name="lucide:sun"
+      size="20"
+    />
+    <Icon
+      v-else
+      name="lucide:moon-star"
+      size="20"
+    />
   </button>
 </template>

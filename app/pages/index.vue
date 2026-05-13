@@ -4,7 +4,7 @@ const { data } = await useFetch("/api/hello");
 
 <template>
   <div>
-    <p>Hello {{ data?.hello }}</p>
+    <p>{{ $t("home.greeting", { name: data?.hello }) }}</p>
     <Welcome />
   </div>
 </template>

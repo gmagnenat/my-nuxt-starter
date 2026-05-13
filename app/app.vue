@@ -1,9 +1,10 @@
 <script setup lang="ts">
+const { t } = useI18n();
 useSeoMeta({
-  title: "Nuxt Starter",
-  ogTitle: "Nuxt Starter",
-  description: "A minimal Nuxt starter with Tailwind, ESLint, and more.",
-  ogDescription: "A minimal Nuxt starter with Tailwind, ESLint, and more.",
+  title: t("seo.title"),
+  ogTitle: t("seo.title"),
+  description: t("seo.description"),
+  ogDescription: t("seo.description"),
 });
 </script>
 

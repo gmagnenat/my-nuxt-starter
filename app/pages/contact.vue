@@ -4,7 +4,7 @@
 
 <template>
   <div>
-    <h1>Contact</h1>
+    <h1>{{ $t("contact.title") }}</h1>
   </div>
 </template>
 

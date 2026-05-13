@@ -13,6 +13,7 @@ export default defineNuxtConfig({
     "@vueuse/nuxt",
     "@nuxtjs/seo",
     "@nuxt/icon",
+    "@nuxtjs/i18n",
   ],
   site: {
     // eslint-disable-next-line node/no-process-env
@@ -27,6 +28,16 @@ export default defineNuxtConfig({
   icon: {
     mode: "css",
     cssLayer: "base",
+  },
+  i18n: {
+    locales: [
+      { code: "de", language: "de-CH", file: "de.json" },
+      { code: "fr", language: "fr-CH", file: "fr.json" },
+      { code: "it", language: "it-CH", file: "it.json" },
+      { code: "en", language: "en-US", file: "en.json" },
+    ],
+    defaultLocale: "en",
+    strategy: "prefix_except_default",
   },
   runtimeConfig: {
     // Server-only keys (NUXT_API_SECRET)

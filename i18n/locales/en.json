@@ -1,0 +1,27 @@
+{
+  "common": {
+    "home": "Home",
+    "contact": "Contact",
+    "goHome": "Go Home",
+    "toggleDarkMode": "Toggle dark mode"
+  },
+  "header": {
+    "title": "Nuxt Starter - en"
+  },
+  "footer": {
+    "text": "This is a footer"
+  },
+  "home": {
+    "greeting": "Hello {name}!"
+  },
+  "contact": {
+    "title": "Contact"
+  },
+  "error": {
+    "fallback": "Something went wrong"
+  },
+  "seo": {
+    "title": "Nuxt starter",
+    "description": "A minimal nuxt starter with i18n, tailwind, eslint, typescript"
+  }
+}
