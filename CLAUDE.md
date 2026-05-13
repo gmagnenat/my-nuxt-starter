@@ -8,7 +8,11 @@ Minimal Nuxt 4 starter with batteries-included tooling.
 - **Styling:** Tailwind CSS 4 (Vite plugin), tailwind-merge
 - **Linting:** ESLint (antfu config) + Prettier (via eslint-plugin-format) + vuejs-accessibility
 - **Testing:** Vitest + @nuxt/test-utils
+- **i18n:** @nuxtjs/i18n — Swiss locales (de, fr, it, en), prefix_except_default strategy
+- **SEO:** @nuxtjs/seo — site metadata, OG image (satori, zero runtime), robots.txt
+- **Icons:** @nuxt/icon — Lucide icon set, CSS mode
 - **Git hooks:** Husky + lint-staged
+- **CI:** GitHub Actions (lint, typecheck, test)
 
 ## Commands
 
@@ -27,10 +31,12 @@ app/
   composables/   # Auto-imported composables (camelCase: useFoo.ts)
   layouts/       # Layout components
   pages/         # File-based routing
-  utils/         # Auto-imported utility functions
+  utils/         # Auto-imported utility functions (cn.ts, etc.)
   assets/css/    # Tailwind entry point
   error.vue      # Error page
   app.vue        # Root component (SEO defaults here)
+i18n/
+  locales/       # Translation JSON files (de.json, fr.json, it.json, en.json)
 server/
   api/           # API routes (auto-mapped to /api/*)
   utils/         # Server-only utilities
@@ -46,6 +52,11 @@ tests/           # Vitest test files
 - Env vars: `NUXT_*` for server-only, `NUXT_PUBLIC_*` for client-exposed (see .env.example)
 - Access env vars via `useRuntimeConfig()`, never `process.env` directly (enforced by `node/no-process-env` rule)
 - Dark mode: use Tailwind `dark:` variant, managed by @nuxtjs/color-mode
+- i18n: use `const { t } = useI18n()` in `<script setup>`, then `t("key")` in templates (no global `$t`)
+- i18n: default locale is `en` (no URL prefix), other locales get `/de/`, `/fr/`, `/it/` prefix
+- i18n: locale files in `i18n/locales/`, use nested keys (e.g., `common.goHome`)
+- Use `NuxtLinkLocale` for navigation links (auto-prefixes current locale)
+- Icons: use `<Icon name="lucide:icon-name" />` component
 
 ## Testing
 
