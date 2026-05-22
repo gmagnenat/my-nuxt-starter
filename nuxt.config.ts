@@ -3,7 +3,13 @@ import tailwindcss from "@tailwindcss/vite";
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
   compatibilityDate: "2025-07-15",
-  devtools: { enabled: true },
+  devtools: {
+    enabled: true,
+
+    timeline: {
+      enabled: true,
+    },
+  },
   css: ["./app/assets/css/main.css"],
   modules: [
     "@nuxt/eslint",
@@ -14,6 +20,8 @@ export default defineNuxtConfig({
     "@nuxtjs/seo",
     "@nuxt/icon",
     "@nuxtjs/i18n",
+    "@nuxt/a11y",
+    "reka-ui/nuxt",
   ],
   site: {
     // eslint-disable-next-line node/no-process-env
@@ -25,9 +33,25 @@ export default defineNuxtConfig({
   ogImage: {
     zeroRuntime: true,
   },
+  fonts: {
+    providers: {
+      fontshare: false,
+    },
+  },
   icon: {
     mode: "css",
     cssLayer: "base",
+  },
+  a11y: {
+    enabled: true,
+    defaultHighlight: false,
+    logIssues: true,
+    axe: {
+      options: {},
+      runOptions: {
+        runOnly: ["wcag2a"],
+      },
+    },
   },
   i18n: {
     locales: [
@@ -51,6 +75,11 @@ export default defineNuxtConfig({
     classSuffix: "",
   },
   vite: {
+    optimizeDeps: {
+      include: [
+        "reka-ui",
+      ],
+    },
     plugins: [tailwindcss()],
   },
   eslint: {

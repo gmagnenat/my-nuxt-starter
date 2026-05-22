@@ -24,6 +24,14 @@ export default withNuxt(
     ...pluginVueA11y.configs["flat/recommended"],
     {
       rules: {
+        "vuejs-accessibility/label-has-for": [
+          "error",
+          {
+            required: {
+              some: ["nesting", "id"],
+            },
+          },
+        ],
         "vue/max-attributes-per-line": [
           "error",
           {
