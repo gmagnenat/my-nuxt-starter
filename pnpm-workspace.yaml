@@ -15,6 +15,7 @@ minimumReleaseAgeExclude:
   - "@vitest/ui@4.1.7"
   - "@vitest/utils@4.1.7"
   - vitest@4.1.7
+  - esbuild@0.28.1
 shellEmulator: true
 
 trustPolicy: no-downgrade
