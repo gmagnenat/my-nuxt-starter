@@ -16,15 +16,16 @@ function toggle() {
     class="rounded-md p-2 hover:bg-gray-100 dark:hover:bg-gray-800"
     @click="toggle"
   >
+    <!-- CSS picks the icon: the server does not know the color mode, so v-if would mismatch. -->
     <Icon
-      v-if="colorMode.value === 'dark'"
       name="lucide:sun"
       size="20"
+      class="hidden dark:inline-block"
     />
     <Icon
-      v-else
       name="lucide:moon-star"
       size="20"
+      class="dark:hidden"
     />
   </button>
 </template>

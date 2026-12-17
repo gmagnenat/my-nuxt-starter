@@ -9,7 +9,7 @@ Minimal Nuxt 4 starter with batteries-included tooling.
 - **Linting:** ESLint (antfu config) + Prettier (via eslint-plugin-format) + vuejs-accessibility
 - **Testing:** Vitest + @nuxt/test-utils
 - **i18n:** @nuxtjs/i18n — Swiss locales (de, fr, it, en), prefix_except_default strategy
-- **SEO:** @nuxtjs/seo — site metadata, OG image (satori, zero runtime), robots.txt
+- **SEO:** @nuxtjs/seo — site metadata, OG image (satori, off until a page uses it), robots.txt
 - **Icons:** @nuxt/icon — Lucide icon set, CSS mode
 - **Git hooks:** Husky + lint-staged
 - **CI:** GitHub Actions (lint, typecheck, test)
