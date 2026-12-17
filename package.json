@@ -16,7 +16,7 @@
     "test:watch": "vitest --watch",
     "test:run": "vitest run",
     "test:coverage": "vitest run --coverage",
-    "typecheck": "nuxi typecheck",
+    "typecheck": "nuxi typecheck && tsc -b --noEmit",
     "prepare": "husky"
   },
   "dependencies": {
@@ -42,6 +42,7 @@
     "@iconify-json/lucide": "^1.2.167",
     "@nuxt/eslint": "^1.17.0",
     "@testing-library/vue": "^8.1.0",
+    "@typescript/native": "npm:typescript@^7.0.2",
     "@vitest/coverage-v8": "^5.1.2",
     "@vitest/ui": "^5.1.2",
     "eslint": "^10.17.0",
@@ -53,7 +54,7 @@
     "satori": "^0.66.0",
     "tailwind-merge": "^3.7.3",
     "tsx": "^4.23.16",
-    "typescript": "^6.0.3",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
     "vitest": "^5.1.2",
     "vue-tsc": "^3.4.2"
   },

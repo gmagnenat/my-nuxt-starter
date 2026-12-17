@@ -19,7 +19,7 @@ Minimal Nuxt 4 starter with batteries-included tooling.
 - `pnpm dev` — start dev server
 - `pnpm build` — production build
 - `pnpm lint` / `pnpm lint:fix` — lint / auto-fix
-- `pnpm typecheck` — run type checking
+- `pnpm typecheck` — check types twice: `vue-tsc` on TypeScript 6 (includes `.vue` files), then `tsc` on TypeScript 7 (`.ts` files only). `typescript` is an alias for 6 because `vue-tsc` and typescript-eslint do not support 7 yet; TypeScript 7 is `@typescript/native`
 - `pnpm test` — run tests
 - `pnpm test:run` — run tests once (CI)
 
