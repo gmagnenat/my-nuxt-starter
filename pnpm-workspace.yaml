@@ -1,9 +1,4 @@
-allowBuilds:
-  "@parcel/watcher": false
-  esbuild: true
-  sharp: true
-  unrs-resolver: false
-  vue-demi: true
+minimumReleaseAgeExcludePrune: true
 minimumReleaseAgeExclude:
   - "@vitest/coverage-v8@4.1.7"
   - "@vitest/expect@4.1.7"
@@ -16,9 +11,17 @@ minimumReleaseAgeExclude:
   - "@vitest/utils@4.1.7"
   - vitest@4.1.7
   - esbuild@0.28.1
-shellEmulator: true
 
 trustPolicy: no-downgrade
 trustPolicyExclude:
   - chokidar@4.0.3
   - semver@6.3.1
+
+shellEmulator: true
+
+allowBuilds:
+  "@parcel/watcher": false
+  esbuild: true
+  sharp: true
+  unrs-resolver: false
+  vue-demi: true
