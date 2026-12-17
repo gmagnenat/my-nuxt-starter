@@ -21,7 +21,6 @@ coverage
 .fleet
 .idea
 .vscode
-docs
 
 # Local env files
 .env
