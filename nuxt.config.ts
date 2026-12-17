@@ -30,6 +30,10 @@ export default defineNuxtConfig({
     description: "A minimal Nuxt starter with Tailwind, ESlint, and more",
     defaultLocale: "en",
   },
+  // @nuxtjs/seo 6 turns these on by default. aiReady publishes llms.txt, Markdown
+  // copies of pages and an AI opt-in in robots.txt; skewProtection keeps old build assets.
+  aiReady: false,
+  skewProtection: false,
   ogImage: {
     zeroRuntime: true,
   },
@@ -80,7 +84,9 @@ export default defineNuxtConfig({
         "reka-ui",
       ],
     },
-    plugins: [tailwindcss()],
+    plugins: [
+      tailwindcss(),
+    ],
   },
   eslint: {
     config: {

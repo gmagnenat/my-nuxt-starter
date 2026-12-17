@@ -3,7 +3,9 @@ const { t } = useI18n();
 const colorMode = useColorMode();
 
 function toggle() {
-  colorMode.preference = colorMode.value === "dark" ? "light" : "dark";
+  colorMode.preference = colorMode.value === "dark"
+    ? "light"
+    : "dark";
 }
 </script>
 
