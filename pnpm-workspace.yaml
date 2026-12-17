@@ -19,6 +19,12 @@ trustPolicyExclude:
 
 shellEmulator: true
 
+overrides:
+  # Remove once @mapbox/node-pre-gyp (via nitropack > @vercel/nft) depends on tar 8.
+  tar: ^8.0.2
+  # Remove once eslint-plugin-format depends on an oxfmt release that uses tinypool 2.1.2 or later.
+  tinypool: ^2.2.0
+
 allowBuilds:
   "@parcel/watcher": false
   esbuild: true
