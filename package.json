@@ -29,7 +29,7 @@
     "@nuxtjs/i18n": "^10.8.0",
     "@nuxtjs/seo": "^5.3.16",
     "@tailwindcss/vite": "^4.3.5",
-    "@vueuse/nuxt": "^14.4.0",
+    "@vueuse/nuxt": "^15.1.0",
     "nuxt": "^4.7.1",
     "prettier": "^3.10.3",
     "reka-ui": "^2.12.0",
