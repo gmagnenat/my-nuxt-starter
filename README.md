@@ -11,7 +11,7 @@ A minimal, opinionated Nuxt 4 starter with batteries-included tooling.
 - **Vitest** — configured with `@nuxt/test-utils` and happy-dom
 - **Nuxt Modules** — color-mode, fonts, image, icon, vueuse, seo, i18n
 - **i18n** — Swiss locales (de, fr, it, en) with `@nuxtjs/i18n`, prefix routing, locale switcher
-- **SEO** — `@nuxtjs/seo` with site metadata, OG image (satori), robots.txt
+- **SEO** — `@nuxtjs/seo` with site metadata, OG image (satori, off by default), robots.txt
 - **Icons** — `@nuxt/icon` with Lucide icon set (CSS mode)
 - **CI** — GitHub Actions workflow (lint, typecheck, test)
 

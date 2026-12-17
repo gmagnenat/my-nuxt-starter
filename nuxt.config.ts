@@ -34,7 +34,10 @@ export default defineNuxtConfig({
   // copies of pages and an AI opt-in in robots.txt; skewProtection keeps old build assets.
   aiReady: false,
   skewProtection: false,
+  // No page defines an OG image. To use them, remove `enabled` and install a renderer
+  // (`@resvg/resvg-js` for satori).
   ogImage: {
+    enabled: false,
     zeroRuntime: true,
   },
   fonts: {
