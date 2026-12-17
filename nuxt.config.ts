@@ -80,7 +80,9 @@ export default defineNuxtConfig({
         "reka-ui",
       ],
     },
-    plugins: [tailwindcss()],
+    plugins: [
+      tailwindcss(),
+    ],
   },
   eslint: {
     config: {
